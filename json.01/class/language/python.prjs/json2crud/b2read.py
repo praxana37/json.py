@@ -1,0 +1,10 @@
+from a2controller import *
+
+readDatas()
+'''
+rno       sname     m1        m2        total     average   result    
+1001      x5        56.5      63        119.5     59.75     pass      
+1002      x3        43.0      36.5      79.5      39.75     pass      
+1004      x2        47.5      54.5      102.0     51.0      pass      
+1001      x5        56.5      63        119.5     59.75     pass 
+'''
